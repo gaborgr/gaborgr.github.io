@@ -49,12 +49,11 @@ because a portfolio that needs a toolchain to publish is a portfolio that stops 
 docs/
   index.html        the whole site, including the i18n dictionaries
   assets/
-    styles.css      the design system: tokens, layout, components
-    shots/          product screenshots (webp)
-    apps/           app icons
-    logos/          stack logos
+    redesign/       product screenshots, wordmarks and portfolio photos (webp)
+    logos/, tech/   stack logos
+    fonts/, js/     self-hosted fonts and the analytics script
     og.png          social preview card
-    favicon.svg
+    favicon-*.png
   cv/               CV in PDF, copied from the plan-2027 repo
 ```
 
