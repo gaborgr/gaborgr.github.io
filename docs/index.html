@@ -38,6 +38,7 @@
   "address": { "@type": "PostalAddress", "addressLocality": "Santiago", "addressCountry": "CL" },
   "knowsLanguage": ["Spanish", "English"],
   "knowsAbout": ["Python", "Django", "PostgreSQL", "TypeScript", "React Native", "Next.js", "Supabase", "Docker"],
+  "worksFor": { "@type": "Organization", "name": "Teddy Code", "url": "https://teddy-code.com/" },
   "sameAs": ["https://www.linkedin.com/in/gguerra-code/", "https://github.com/gaborgr"]
 }
 </script>
@@ -363,7 +364,8 @@ section { position: relative; }
 .step .when { display: block; margin-top: .1rem; font-size: .9rem; font-weight: 600; color: var(--ink-3); }
 .step p { margin-top: .6rem; font-size: .95rem; line-height: 1.6; color: var(--ink-2); max-width: 24rem; }
 .chips { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .9rem; }
-.chips span { font-size: .76rem; font-weight: 700; padding: .3rem .6rem; border-radius: 8px; background: #fff; border: 1px solid var(--line); color: var(--ink); box-shadow: var(--shadow-sm); }
+.chips a { text-decoration: none; }
+.chips span, .chips a { font-size: .76rem; font-weight: 700; padding: .3rem .6rem; border-radius: 8px; background: #fff; border: 1px solid var(--line); color: var(--ink); box-shadow: var(--shadow-sm); }
 .dest {
   position: relative; overflow: hidden; padding: 1.6rem 1.6rem 1.7rem; border-radius: 20px; color: #fff;
   background:
@@ -864,7 +866,7 @@ section { position: relative; }
         <h3 data-i18n="journey.s3">Software Developer</h3>
         <span class="when" data-i18n="journey.w3">2025 – Present</span>
         <p data-i18n="journey.d3">Backend developer on a production Django platform, and builder of my own web and mobile products under Teddy Code.</p>
-        <div class="chips"><span>Syzlab</span><span>Teddy Code</span></div>
+        <div class="chips"><span>Syzlab</span><a href="https://teddy-code.com/" target="_blank" rel="noopener">Teddy Code</a></div>
       </li>
       <li class="rv" style="--i:3">
         <div class="dest">
@@ -1112,15 +1114,8 @@ section { position: relative; }
   const toTop = document.querySelector(".to-top");
   addEventListener("scroll", () => toTop.classList.toggle("show", scrollY > innerHeight * 1.2), { passive: true });
 
-  // Medicion: descarga de CV
-  document.querySelectorAll("[data-cv]").forEach((a) => a.addEventListener("click", () => {
-    const area = a.closest("header, .drawer") ? "header" : a.closest("footer") ? "footer" : "content";
-    if (window.tcBusinessTrack) window.tcBusinessTrack("cv_download", area);
-    else (window.tcBusinessQueue = window.tcBusinessQueue || []).push({ event: "cv_download", area });
-  }));
 })();
 </script>
 <!-- Cloudflare Web Analytics --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "1fd71116c88f4567b82836948c72e16a"}'></script><!-- End Cloudflare Web Analytics -->
-<script src="/assets/js/business-metrics.js?v=1" async fetchpriority="low"></script>
 </body>
 </html>
