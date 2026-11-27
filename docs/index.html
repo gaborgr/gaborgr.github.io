@@ -422,6 +422,11 @@ section { position: relative; }
 .rv { opacity: 0; transform: translateY(18px); transition: opacity .8s var(--ease), transform .8s var(--ease); transition-delay: calc(var(--i, 0) * 70ms); }
 .rv.in { opacity: 1; transform: none; }
 .no-js .rv { opacity: 1; transform: none; }
+/* Movil: slide-up puro, sin fade */
+@media (max-width: 600px) {
+  .rv { opacity: 1; transform: translateY(40px); transition: transform .7s var(--ease); transition-delay: calc(var(--i, 0) * 70ms); }
+  .rv.in { transform: none; }
+}
 
 /* ---------- Responsive ---------- */
 @media (max-width: 1180px) {
@@ -785,10 +790,10 @@ section { position: relative; }
       <a class="wcard rv" style="--i:2" href="https://quecalifico.com/" target="_blank" rel="noopener">
         <div class="browser">
           <div class="bar"><span class="dots"><i></i><i></i><i></i></span><span class="addr"><svg class="icon"><use href="#so-lock-keyhole-minimalistic-bold"/></svg>quecalifico.com</span></div>
-          <div class="shot"><img src="./assets/redesign/web/quecalifico/screenshot-1280.webp" alt="QueCalifico" loading="lazy" width="1280" height="800"></div>
+          <div class="shot"><img src="./assets/redesign/web/quecalifico/screenshot-1280.webp" alt="QueCalifico" loading="lazy" width="1280" height="903"></div>
         </div>
         <div class="body">
-          <div class="head"><div class="wmark tall"><img src="./assets/redesign/web/quecalifico/logo-wordmark.webp" alt="QueCalifico" width="616" height="132"></div><span class="go"><svg class="icon"><use href="#so-arrow-right-up-bold"/></svg></span></div>
+          <div class="head"><div class="wmark tall"><img src="./assets/redesign/web/quecalifico/quecalifico-nombre-960.webp" alt="QueCalifico" width="960" height="258"></div><span class="go"><svg class="icon"><use href="#so-arrow-right-up-bold"/></svg></span></div>
           <p data-i18n="web.quecalifico">Financial eligibility for people in the US without an SSN.</p>
           <div class="tags"><span>Next.js</span><span>TypeScript</span><span>Static</span></div>
         </div>
